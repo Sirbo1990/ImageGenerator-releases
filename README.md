@@ -1,5 +1,50 @@
-# ImageGenerator Releases
+# Aperture
 
-This repo only holds release builds for [Sirbo1990/ImageGenerator](https://github.com/Sirbo1990/ImageGenerator) (private).
+**AI image generation, upscaling & music — as a native Mac app.**
 
-Download installers from the [Releases](https://github.com/Sirbo1990/ImageGenerator-releases/releases) page.
+Aperture is a fast, local desktop studio for Google's and OpenAI's latest generative models. No subscription, no middleman: you bring your own API keys and pay the providers directly — Aperture is free.
+
+<p>
+  <a href="https://github.com/Sirbo1990/ImageGenerator-releases/releases/latest"><b>⬇️ Download the latest version (macOS, Apple Silicon)</b></a>
+</p>
+
+---
+
+## ✨ What it does
+
+- 🎨 **Image generation** — Google **Nano Banana 2** (Vertex AI) and OpenAI **GPT Image 2**, with batch generation, aspect-ratio, quality and quantity controls
+- 🪄 **Prompt Builder** — a chat assistant (powered by Gemini) that interviews you and crafts optimized prompts for 6 model families: GPT Image 2, Nano Banana 2, Kling 3.0, Seedance 2.0 and Lyria 3 — with image attachments as references
+- 🔍 **AI upscaling** — enlarge results with a before/after comparison slider
+- 🎵 **Music generation** — create tracks with Google **Lyria 3**
+- 🖼️ **Beautiful gallery** — results in a continuous justified layout with natural aspect ratios, hover actions and one-click reuse
+- 📁 **Session history** — every generation is saved locally and organized into sessions
+- 🔄 **Auto-updates** — the app checks for new versions and updates itself in one click
+
+## 🔑 Bring your own keys
+
+Aperture ships with **no keys, no accounts, no telemetry**. On first launch you add your own:
+
+- **Google Cloud / Vertex AI** key — for Nano Banana 2, Lyria 3
+- **OpenAI** key — for GPT Image 2
+- **Gemini** key — for the Prompt Builder
+
+Keys are stored in the **macOS Keychain** on your machine and are only ever sent to Google/OpenAI directly. Your images and music are written to folders you choose — nothing leaves your Mac otherwise.
+
+## 📦 Install
+
+1. Download the `.dmg` from the [latest release](https://github.com/Sirbo1990/ImageGenerator-releases/releases/latest)
+2. Open it and drag **Aperture** into **Applications**
+3. **First launch:** right-click the app → **Open** → **Open**
+   (the app is not notarized with Apple, so macOS shows a warning once — if macOS says the app "is damaged", run this once in Terminal instead: `xattr -cr /Applications/Aperture.app`)
+4. Add your API keys under **Settings** and start generating
+
+**Requirements:** Mac with Apple Silicon (M1 or newer), macOS 13+
+
+## ⬆️ Updating
+
+Aperture updates itself automatically.
+**Exception:** if you are on **v0.3.2 or older**, the auto-updater will show a signature error one time (the update key was rotated) — simply download the latest `.dmg` from this page and reinstall once. After that, auto-updates work again.
+
+---
+
+*Source code lives in a private repository; this repo hosts the release builds and the update feed.*
