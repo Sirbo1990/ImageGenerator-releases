@@ -8,6 +8,8 @@ Aperture is a fast, local desktop studio for Google's and OpenAI's latest genera
   <a href="https://github.com/Sirbo1990/ImageGenerator-releases/releases/latest"><b>⬇️ Download the latest version (macOS, Apple Silicon)</b></a>
 </p>
 
+![Aperture — generation view with justified results gallery](screenshots/generation.jpg)
+
 ---
 
 ## 💡 Why Aperture?
@@ -18,12 +20,27 @@ Web-based AI tools trap your results in the browser: you generate, then click, d
 
 - 🎨 **Image generation** — Google **Nano Banana 2**, OpenAI **GPT Image 2** and **FLUX 2**, with batch generation, aspect-ratio, quality and quantity controls
 - 🎬 **Cinema Studio** — craft cinematic images without prompt engineering: pick a lens (anamorphic, 85mm portrait, fisheye…), aperture (f/1.4 heavy bokeh to f/11 deep focus) and camera look from curated menus, and Aperture composes the prompt for you
-- 🪄 **Prompt Builder** — a chat assistant (powered by Gemini) that interviews you and crafts optimized prompts for 6 model families: GPT Image 2, Nano Banana 2, Kling 3.0, Seedance 2.0 and Lyria 3 — with image attachments as references
+- 🪄 **Prompt Builder** — a chat assistant (powered by Gemini) that interviews you and crafts optimized prompts for 6 model families: Midjourney, GPT Image 2, Nano Banana, Kling, Seedance and Lyria — with image attachments as references and full prompt version history
 - 🔍 **AI upscaling** — enlarge results with a before/after comparison slider
 - 🎵 **Music generation** — create tracks with Google **Lyria 3**
 - 🖼️ **Beautiful gallery** — results in a continuous justified layout with natural aspect ratios, hover actions and one-click reuse
 - 📁 **Session history** — every generation is saved locally and organized into sessions
 - 🔄 **Auto-updates** — the app checks for new versions and updates itself in one click
+
+![Prompt Builder — chat-based prompt crafting with model tabs and version history](screenshots/prompt-builder.png)
+
+<table>
+  <tr>
+    <td align="center"><b>Cinema Studio</b><br>cinematic looks without prompting</td>
+    <td align="center"><b>Generation settings</b><br>quantity, ratio, thinking, up to 4k</td>
+    <td align="center"><b>Output</b><br>straight into your project folder</td>
+  </tr>
+  <tr>
+    <td><img src="screenshots/cinema-studio.png" alt="Cinema Studio panel"></td>
+    <td><img src="screenshots/settings.png" alt="Generation settings panel"></td>
+    <td><img src="screenshots/output.png" alt="Output folder panel"></td>
+  </tr>
+</table>
 
 ## 🔑 Bring your own keys
 
