@@ -10,9 +10,14 @@ Aperture is a fast, local desktop studio for Google's and OpenAI's latest genera
 
 ---
 
+## 💡 Why Aperture?
+
+Web-based AI tools trap your results in the browser: you generate, then click, download, rename, and sort — image by image. Aperture removes that wall. **Every image lands on your Mac the moment it's generated**, in the folder you choose, with clean filenames — instantly ready for Photoshop, Lightroom, Affinity and all the good old tools your real workflow lives in. Generate in batches, keep working locally.
+
 ## ✨ What it does
 
 - 🎨 **Image generation** — Google **Nano Banana 2** (Vertex AI) and OpenAI **GPT Image 2**, with batch generation, aspect-ratio, quality and quantity controls
+- 🎬 **Cinema Studio** — craft cinematic images without prompt engineering: pick a lens (anamorphic, 85mm portrait, fisheye…), aperture (f/1.4 heavy bokeh to f/11 deep focus) and camera look from curated menus, and Aperture composes the prompt for you
 - 🪄 **Prompt Builder** — a chat assistant (powered by Gemini) that interviews you and crafts optimized prompts for 6 model families: GPT Image 2, Nano Banana 2, Kling 3.0, Seedance 2.0 and Lyria 3 — with image attachments as references
 - 🔍 **AI upscaling** — enlarge results with a before/after comparison slider
 - 🎵 **Music generation** — create tracks with Google **Lyria 3**
