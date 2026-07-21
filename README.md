@@ -16,7 +16,7 @@ Web-based AI tools trap your results in the browser: you generate, then click, d
 
 ## ✨ What it does
 
-- 🎨 **Image generation** — Google **Nano Banana 2** (Vertex AI) and OpenAI **GPT Image 2**, with batch generation, aspect-ratio, quality and quantity controls
+- 🎨 **Image generation** — Google **Nano Banana 2**, OpenAI **GPT Image 2** and **FLUX 2**, with batch generation, aspect-ratio, quality and quantity controls
 - 🎬 **Cinema Studio** — craft cinematic images without prompt engineering: pick a lens (anamorphic, 85mm portrait, fisheye…), aperture (f/1.4 heavy bokeh to f/11 deep focus) and camera look from curated menus, and Aperture composes the prompt for you
 - 🪄 **Prompt Builder** — a chat assistant (powered by Gemini) that interviews you and crafts optimized prompts for 6 model families: GPT Image 2, Nano Banana 2, Kling 3.0, Seedance 2.0 and Lyria 3 — with image attachments as references
 - 🔍 **AI upscaling** — enlarge results with a before/after comparison slider
@@ -27,13 +27,12 @@ Web-based AI tools trap your results in the browser: you generate, then click, d
 
 ## 🔑 Bring your own keys
 
-Aperture ships with **no keys, no accounts, no telemetry**. On first launch you add your own:
+Aperture ships with **no keys, no accounts, no telemetry**. On first launch you add just **two keys**:
 
-- **Google Cloud / Vertex AI** key — for Nano Banana 2, Lyria 3
-- **OpenAI** key — for GPT Image 2
-- **Gemini** key — for the Prompt Builder
+- **Google AI Studio** key ([get one free](https://aistudio.google.com/apikey)) — for Nano Banana 2, Lyria 3 and the Prompt Builder
+- **Fal.ai** key ([fal.ai](https://fal.ai)) — for GPT Image 2, FLUX 2 and upscaling
 
-Keys are stored in the **macOS Keychain** on your machine and are only ever sent to Google/OpenAI directly. Your images and music are written to folders you choose — nothing leaves your Mac otherwise.
+Keys are stored in the **macOS Keychain** on your machine and are only ever sent to Google/Fal directly. Your images and music are written to folders you choose — nothing leaves your Mac otherwise.
 
 ## 📦 Install
 
